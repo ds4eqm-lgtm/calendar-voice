@@ -1,1 +1,1 @@
-{"vc": 3, "show": "Ver 0.3", "apk": "https://github.com/ds4eqm-lgtm/calendar-voice/raw/main/download/calendar-voice.apk", "sha256": "37f55b497441338b2a176746b48799ba3f380a3c8a0596913ed7fe483dd1e0b3", "notes": "새 판이면 업데이트 단추 깜빡임 + 묻지 않고 설치"}
+{"vc": 4, "show": "Ver 0.4", "apk": "https://github.com/ds4eqm-lgtm/calendar-voice/raw/main/download/calendar-voice.apk", "sha256": "4391c1197149d509c936b49accd6d8f170614c657b454532db95b64d45072fe1", "notes": "[⏸ 일시정지] 단추(앱 화면과 알림 창): 누르면 그 자리에서 멈추고, [▶ 이어 듣기]를 누르면 멈춘 자리부터 이어서 읽음. 저장된 파일 듣기에도 같음. [⏹ 멈추기]는 완전히 끝내고 다음엔 처음부터."}
