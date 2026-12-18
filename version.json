@@ -1,1 +1,1 @@
-{"vc": 17, "show": "Ver 0.17", "apk": "https://github.com/ds4eqm-lgtm/calendar-voice/raw/main/download/calendar-voice.apk", "sha256": "41c3f7cf30d01e1e0d012aecf163737b72b7f7aa672ae55598e0aa9d9d232a13", "notes": "끼인 휴일은 '휴일이 N번 끼어 있습니다'만 읽고 날짜를 나열하지 않음. 기간 일정·기한·휴가는 '무엇, 12월 21일 월요일부터 12월 25일 금요일까지'처럼 첫날과 끝날만."}
+{"vc": 18, "show": "Ver 0.18", "apk": "https://github.com/ds4eqm-lgtm/calendar-voice/raw/main/download/calendar-voice.apk", "sha256": "1a3ae4773c4c7b37607a8abe49a4e5bf0b41bba1a9007fe1368aba12ccb80b5e", "notes": "끼인 휴일은 '그 사이 휴일이 5일 있습니다'까지만 읽고 끝냄 (날짜 나열·덧붙이는 당부 없음)."}
